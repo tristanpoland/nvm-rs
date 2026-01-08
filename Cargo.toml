@@ -2,5 +2,7 @@
 name = "nvm_rs"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "A Rust crate that provides the `nvm!` macro to run safe code within unsafe blocks."
 
 [dependencies]
